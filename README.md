@@ -1,6 +1,6 @@
-# Paper2Paper-Skill（以刊写刊）
+# Paper2Paper-Skill
 
-> **以刊写刊 · 跨领域通用的“实证对照学习式”中文学术论文六轮辅助成稿与规范定稿 Agent Skill**  
+> **跨领域通用的“实证对照学习式”中文学术论文六轮辅助成稿与规范定稿 Agent Skill**  
 > *Learn-from-Exemplars Agent Skill for Chinese Empirical Academic Writing — dynamically aligning manuscript structure, prose, tables, figures, and citations with published target-journal exemplars.*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)

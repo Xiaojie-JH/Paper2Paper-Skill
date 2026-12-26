@@ -1,9 +1,11 @@
-# Paper2Paper-Skill
+# Paper2Paper-Skill（以刊写刊）
 
-> **跨领域通用的“实证对照学习式”中文学术论文多轮成稿与修改 Agent Skill（Learn-from-Exemplars）**
+> **以刊写刊 · 跨领域通用的“实证对照学习式”中文学术论文六轮辅助成稿与规范定稿 Agent Skill**  
+> *Learn-from-Exemplars Agent Skill for Chinese Empirical Academic Writing — dynamically aligning manuscript structure, prose, tables, figures, and citations with published target-journal exemplars.*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Format: Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-green.svg)](./SKILL.md)
+[![Academic Integrity](https://img.shields.io/badge/Academic%20Integrity-Data--Grounded%20%26%20Anti--Plagiarism-brightgreen.svg)](#学术诚信与合规使用声明)
 
 ---
 
@@ -59,6 +61,25 @@ flowchart TD
 
 ---
 
+## 三方对照长什么样？（5 秒看懂差异）
+
+写任何一节正文（或重构任意表/图）时，本技能**不凭空套模板**，而是呈现如下三方对照供作者选样与拍板：
+
+```text
+【1. 目标期刊同内容、同位置零省略实刊原文（≥3~5 篇，附出处、字数与首选推荐理由）】
+  例：范例 A（某核心期刊 2025，380 字）先以总样本与核心占比起笔，再按分组递进报显著差异，
+      不显著项一句话带过；范例 B（某核心期刊 2024，410 字）…… → 推荐参考范例 A 节奏。
+
+【2. 本研究真实分析结果 / 当前原稿】
+  展示作者本地实跑锁定的统计 CSV 核心数值与原稿草稿，核查是否有遗漏、越界或防御赘语。
+
+【3. 原创重构新稿（仅学结构、语域与嵌数节奏，严禁抄袭原句）+ 防遗忘自检】
+  输出与目标刊语域一致、去翻译腔、去防御补丁的新稿，并附：
+  [✓] 零省略中文实刊 ≥3 篇  [✓] 通过反防御四问  [✓] 字数落入动态标尺  [✓] 0 篡改数据
+```
+
+---
+
 ## 目录结构
 
 ```text
@@ -94,12 +115,12 @@ Paper2Paper-Skill/
 
 ---
 
-## 快速上手：新研究一键启动提示词
+## 快速上手：新研究启动提示词（作者全程主导）
 
-在任意新研究领域完成数据分析后，发送以下提示词即可自动唤醒 `paper2paper-skill`：
+在任意新研究领域完成真实数据分析后，发送以下提示词即可自动唤醒 `paper2paper-skill`：
 
 ```text
-请严格调用 `paper2paper-skill`（Paper2Paper-Skill）技能，从我的新研究数据分析结果出发，完成内容选取、同内容同位置中文实刊三方对照学习、图表对标重构、文献双层验真、反防御润色直至可投稿 Word 定稿。
+请严格调用 `paper2paper-skill`（Paper2Paper-Skill）技能，基于我的真实数据分析结果，按六轮学习式流程辅助完成内容选取、同内容同位置中文实刊三方对照学习、图表对标重构、文献双层验真、反防御润色直至可投稿 Word 规范定稿。
 
 【项目输入】
 1. 研究主题/初步题目：【填写】
@@ -111,6 +132,17 @@ Paper2Paper-Skill/
 
 ---
 
+## 学术诚信与合规使用声明
+
+`Paper2Paper-Skill` 定位为**科研写作辅助、期刊体例对标与投稿质量核验工具**，使用者须严格遵守以下学术规范：
+
+1. **真实数据底线**：本技能仅用于基于研究者**自身真实实验/调查数据与合法统计分析结果**的成稿辅助，严禁用于数据造假、篡改统计结果或编造参考文献。
+2. **仅学范式，严禁抄袭**：对照已刊实刊仅限学习**章节布局、信息组织顺序、学术语域、图表形态与引用生态**，严禁照搬、拼凑或简单替换实体洗稿原文语句，投稿前须独立完成查重检验。
+3. **作者主体责任**：AI 仅作为写作与质检助手，**不能作为论文署名作者**；作者对论文的全部科学观点、数据真实性与原创性承担最终责任。
+4. **遵循期刊 AI 披露政策**：请按目标期刊与所在机构的现行规定，在投稿时如实申报 AI 辅助润色、排版或代码核验的使用情况。
+
+---
+
 ## 可选协同技能（非必须，装了效果更佳）
 
 本技能已内置全部核心细则，可独立运行；若你的环境中同时安装了以下技能，Round 5 会自动协同调用：
@@ -118,21 +150,6 @@ Paper2Paper-Skill/
 - `stylish-academic-writing`（强化学术动词与长短句节奏）
 - `anti-defensive-writing`（反防御性写作深度审查）
 - `nature-ref-verifier`（多源 API 参考文献逐字段交叉验真）
-
----
-
-## 支持作者（Buy Me a Coffee）
-
-如果 `Paper2Paper-Skill` 帮你少走了弯路、顺利推进了论文写作或投稿，欢迎点个 **Star ⭐** 让更多人看到；也欢迎随缘请作者喝杯咖啡 ☕
-
-<table>
-  <tr>
-    <td align="center">
-      <img src="./wechat-reward.png" width="220" alt="微信赞赏码"/><br/>
-      <sub>微信赞赏</sub>
-    </td>
-  </tr>
-</table>
 
 ---
 

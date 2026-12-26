@@ -131,7 +131,7 @@ Paper2Paper-Skill/
 <table>
   <tr>
     <td align="center">
-      <img src="./assets/wechat-reward.png" width="220" alt="微信赞赏码"/><br/>
+      <img src="./wechat-reward.png" width="220" alt="微信赞赏码"/><br/>
       <sub>微信赞赏</sub>
     </td>
   </tr>

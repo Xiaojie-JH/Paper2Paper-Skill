@@ -1,6 +1,6 @@
-# Paper2Paper-Skill（以刊写刊）
+# Paper2Paper-Skill
 
-> **以刊写刊 · 跨领域通用的“实证对照学习式”中文学术论文多轮成稿与修改 Agent Skill（Learn-from-Exemplars）**
+> **跨领域通用的“实证对照学习式”中文学术论文多轮成稿与修改 Agent Skill（Learn-from-Exemplars）**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Format: Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-green.svg)](./SKILL.md)

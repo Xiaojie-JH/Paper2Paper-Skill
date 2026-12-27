@@ -1,6 +1,6 @@
-# Paper2Paper-Skill（以刊写刊）
+# Paper2Paper-Skill
 
-> **以刊写刊 · 跨领域通用的“实证对照学习式”中文学术论文六轮辅助成稿与规范定稿 Agent Skill**  
+> **跨领域通用的“实证对照学习式”中文学术论文六轮辅助成稿与规范定稿 Agent Skill**  
 > *Learn-from-Exemplars Agent Skill for Chinese Empirical Academic Writing — dynamically aligning manuscript structure, prose, tables, figures, and citations with published target-journal exemplars.*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
@@ -151,6 +151,21 @@ Paper2Paper-Skill/
 - `stylish-academic-writing`（强化学术动词与长短句节奏）
 - `anti-defensive-writing`（反防御性写作深度审查）
 - `nature-ref-verifier`（多源 API 参考文献逐字段交叉验真）
+
+---
+
+## 支持作者（Buy Me a Coffee）
+
+如果 `Paper2Paper-Skill` 帮你少走了弯路、顺利推进了论文写作或投稿，欢迎点个 **Star ⭐** 让更多人看到；也欢迎随缘请作者喝杯咖啡 ☕
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="./wechat-reward.png" width="220" alt="微信赞赏码"/><br/>
+      <sub>微信赞赏</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 

@@ -140,6 +140,20 @@ Paper2Paper-Skill/
 
 ---
 
+## 支持作者（Buy Me a Coffee）
+
+如果 `Paper2Paper-Skill` 帮你少走了弯路、顺利推进了论文写作或投稿，欢迎点个 **Star ⭐** 让更多人看到；也欢迎随缘请作者喝杯咖啡 ☕
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="./wechat-reward.png" width="220" alt="微信赞赏码"/><br/>
+      <sub>微信赞赏</sub>
+    </td>
+  </tr>
+</table>
+
+---
 ## 可选协同技能
 
 本技能可独立运行；若环境中同时安装了以下技能，精修与验真阶段可自动协同：
